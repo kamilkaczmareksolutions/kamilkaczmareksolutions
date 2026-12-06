@@ -10,6 +10,12 @@ Since June 2026 I have contributed to the evals track of an open Polish LLM lab 
 
 English B2. Bachelor's in marketing and sales, Uniwersytet WSB Merito Chorzów, 2020-2024. Based in Katowice, Poland.
 
+#### Grok
+
+I run a personal work system on Grok Bot and on Grok Build cloud agents. The fleet has about 50 specialized bots. Their work covers research, routines, routine dispatch, repository watch, security problems, pull requests, recruiting, personal finance, training, and diet. Git is the only source of truth for each bot. Grok Build cloud agents do the heavy code work. They use `grok-4.7` and `composer-2.5`, and they load the pstack skill set. No bot sends anything on my behalf unless I approve that send.
+
+[Fleet page for a reviewer](https://github.com/kamilkaczmareksolutions/kamilkaczmareksolutions/blob/main/GROK-FLEET.md)
+
 #### What I build
 
 - RAG knowledge bases on Discord
